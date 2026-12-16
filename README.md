@@ -12,6 +12,7 @@ Newest first. Click a PDF to read the full report.
 
 | Project | Chain | Type | Date | Report |
 |---|---|---|---|---|
+| Catholic Token Sale | Solana | Token Sale, Token-2022 | 2026<br>Dec&nbsp;16 | [PDF](reports/2026-12-16_Catholic_Token_Sale_audit_report.pdf) |
 | Catchem Marketplace and Gacha | Solana | NFT Marketplace, Gacha | 2026<br>Dec&nbsp;7 | [PDF](reports/2026-12-07_Catchem_Marketplace_and_Gacha_audit_report.pdf) |
 | M0 Issuance V2 SVM | Solana | Stablecoin Infrastructure | 2026<br>Oct&nbsp;30 | [PDF](reports/2026-10-30_M0_Issuance_V2_SVM_audit_report.pdf) |
 | M0 Issuance V2 EVM | EVM | Stablecoin Infrastructure | 2026<br>Oct&nbsp;29 | [PDF](reports/2026-10-29_M0_Issuance_V2_EVM_audit_report.pdf) |
